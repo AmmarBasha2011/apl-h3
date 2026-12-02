@@ -1,0 +1,18 @@
+{
+  "name": "h3",
+  "version": "1.0.0",
+  "title": "مكتبة h3 للغة APL",
+  "description": "شبكة H3 السداسية. كلمات عربية للغة APL تلف حزمة h3.",
+  "entry": "h3_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "h3"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "h3"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-h3"
+}
